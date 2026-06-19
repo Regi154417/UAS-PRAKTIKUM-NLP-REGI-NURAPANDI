@@ -1,0 +1,50 @@
+[
+  {
+    "input": {
+      "article_text": "BREAKING: Vaksin COVID-19 mengandung chip 5G yang bisa melacak lokasi penerima vaksin."
+    },
+    "expected_output": {
+      "overall_verdict": "FALSE"
+    }
+  },
+  {
+    "input": {
+      "article_text": "Pemerintah Indonesia resmi menetapkan 1 Januari sebagai hari libur nasional setiap tahunnya."
+    },
+    "expected_output": {
+      "overall_verdict": "TRUE"
+    }
+  },
+  {
+    "input": {
+      "article_text": "Sebuah pesan berantai menyebutkan bahwa minum air rebusan daun pepaya dapat menyembuhkan semua jenis kanker dalam tiga hari."
+    },
+    "expected_output": {
+      "overall_verdict": "FALSE"
+    }
+  },
+  {
+    "input": {
+      "article_text": "Kabar di media sosial menyebutkan bahwa harga BBM akan naik dua kali lipat mulai bulan depan, tanpa menyebutkan sumber resmi."
+    },
+    "expected_output": {
+      "overall_verdict": "UNVERIFIED"
+    }
+  },
+  {
+    "input": {
+      "article_text": "Beredar klaim bahwa gempa bumi di Cianjur tahun 2022 disebabkan oleh uji coba senjata nuklir bawah tanah."
+    },
+    "expected_output": {
+      "overall_verdict": "FALSE"
+    }
+  },
+  {
+    "input": {
+      "article_text": "Foto yang beredar di WhatsApp mengklaim bahwa banjir besar di Jakarta terjadi karena tanggul sungai Ciliwung sengaja dibuka oleh pihak tertentu."
+    },
+    "expected_output": {
+      "overall_verdict": "MISLEADING"
+    }
+  }
+]
